@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt | Zeleni tir</title>
+  <meta name="description" content="Zeleni tir v Slovenj Gradcu organizira skupinske pohode, delavnice popravil in prostovoljske akcije.">
+  <meta property="og:title" content="Kontakt | Zeleni tir">
+  <meta property="og:description" content="Zeleni tir v Slovenj Gradcu organizira skupinske pohode, delavnice popravil in prostovoljske akcije.">
+  <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+  <header class="glava">
+    <div class="ovitek glava-vsebina">
+      <a class="znak" href="index.html">Zeleni tir</a>
+      <nav aria-label="Glavni meni">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="preference.html">Preference</a>
+        <a href="kontakt.html" class="trenutna" aria-current="page">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="podstran podstran-vijolicna">
+    <div class="ovitek">
+      <p class="oznaka">03 · Piši nam</p>
+      <h1>Kontakt</h1>
+      <div class="kontakt">
+        <p>Te zanima pohod, delavnica ali prostovoljska akcija?</p>
+        <form action="mailto:kontakt@zelenitir.example" method="post" enctype="text/plain">
+          <label for="ime">Ime</label>
+          <input id="ime" name="ime" type="text" autocomplete="name" required>
+
+          <label for="email">E-pošta</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+
+          <label for="sporocilo">Sporočilo</label>
+          <textarea id="sporocilo" name="sporocilo" rows="5"></textarea>
+
+          <button class="gumb" type="submit">Pošlji <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="noga">
+    <div class="ovitek noga-vsebina">
+      <span>Zeleni tir · Slovenj Gradec</span>
+      <span>Avtorica: Klara Povše</span>
+    </div>
+  </footer>
+</body>
+</html>
